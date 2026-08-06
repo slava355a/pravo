@@ -2107,3 +2107,19 @@ section {
 }
 
 
+
+
+
+
+.footer__links {
+    margin-top: 12px;
+}
+
+.footer__links a {
+    color: #4da3ff;
+    text-decoration: none;
+}
+
+.footer__links a:hover {
+    text-decoration: underline;
+}
