@@ -2111,16 +2111,25 @@ section {
 
 
 
-.footer__links {
+.footer__profile {
+    display: inline-block;
     margin-top: 12px;
-}
-
-.footer__links a {
-    
-    color: #ffffff;
+    color: #fff;
     text-decoration: none;
+    transition: color 0.3s ease;
 }
 
-.footer__links a:hover {
+.footer__profile:hover {
+    color: #4da3ff;
     text-decoration: underline;
 }
+
+
+
+
+
+
+
+
+
+
